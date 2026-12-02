@@ -1,7 +1,7 @@
 # Keynote Stage · Product Demo · MotionGit .motion
 
 Template and full package: https://motiongit.com/@motiongit/motiongit-promo-keynote
-Version: 2.6.5
+Version: 2.6.6
 Demo available. Check the official page for current download availability.
 
 Declared runtime profile: html-canvas/1.
