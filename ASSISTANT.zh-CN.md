@@ -3,7 +3,7 @@
 以发布会舞台和大屏展示组织产品演示，适合新品介绍、功能发布与品牌展示。
 
 模板与完整下载: https://motiongit.com/@motiongit/motiongit-promo-keynote
-版本: 2.6.6
+版本: 2.6.7
 Demo 已公开，下载开放状态以官网为准。
 
 ## 技术资料

@@ -5,7 +5,7 @@
   "owner": "motiongit",
   "slug": "motiongit-promo-keynote",
   "website": "https://motiongit.com/@motiongit/motiongit-promo-keynote",
-  "version": "2.6.6",
+  "version": "2.6.7",
   "technical": {
     "en": [
       "Declared runtime profile: html-canvas/1.",
@@ -18,7 +18,7 @@
       "已声明时长随本期内容适配，最终节奏由包内制作计划确定。"
     ]
   },
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-05",
   "availability": "demo-only",
   "title": {
     "en": "Keynote Stage · Product Demo",
